@@ -23,10 +23,13 @@ curl -fsSL https://raw.githubusercontent.com/nobreak-labs/vmctl-releases/main/in
 
 버전/설치 경로를 바꾸려면 각 스크립트 상단의 사용법 주석을 참고하세요.
 
+## 사용법
+
+명령과 플래그 요약은 [CHEATSHEET.md](CHEATSHEET.md)를 참고하세요.
+
 ## 릴리스
 
-빌드 산출물은 [릴리스](https://github.com/nobreak-labs/vmctl-releases/releases) 탭에서
-직접 받을 수도 있습니다:
+실행파일은 [릴리스](https://github.com/nobreak-labs/vmctl-releases/releases) 탭에서 직접 받을 수도 있습니다:
 
 - `vmctl-<version>-windows-amd64.exe`
 - `vmctl-<version>-macos-amd64`
